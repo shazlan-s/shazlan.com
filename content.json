@@ -511,6 +511,16 @@
       "date": "2026-12-17",
       "tags": [],
       "auto": true
+    },
+    {
+      "kind": "photo",
+      "source": "mine",
+      "platform": "instagram",
+      "account": "shazlan",
+      "url": "https://www.instagram.com/p/DhWftbMgTxr/",
+      "date": "2026-12-25",
+      "tags": [],
+      "auto": true
     }
   ]
 }
