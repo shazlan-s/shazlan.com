@@ -551,6 +551,27 @@
       "date": "2026-12-25",
       "tags": [],
       "auto": true
+    },
+    {
+      "kind": "photo",
+      "source": "mine",
+      "platform": "instagram",
+      "account": "shazlan",
+      "url": "https://www.instagram.com/p/DhZZ4HFmXp2/",
+      "date": "2026-12-26",
+      "caption": "Kids waiting for the shuttle bus",
+      "tags": [],
+      "auto": true
+    },
+    {
+      "kind": "photo",
+      "source": "mine",
+      "platform": "instagram",
+      "account": "shazlan",
+      "url": "https://www.instagram.com/p/DhZWpXoA2Rx/",
+      "date": "2026-12-26",
+      "tags": [],
+      "auto": true
     }
   ]
 }
